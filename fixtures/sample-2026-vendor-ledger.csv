@@ -1,0 +1,9 @@
+Vendor Name,State,Entity Type,Payment Method,Category,Total Paid 2026,Expected Triage Bucket
+Northstar Plumbing LLC,TX,LLC-Single,ACH,Subcontractor,4250.00,Federal 1099-NEC Required (>= $2000)
+Badger Design Studio,WI,Sole Prop,Check,Design Services,1150.00,State $600 Exception Review (WI)
+Baystate Copywriting,MA,Sole Prop,ACH,Marketing,850.00,State $600 Exception Review (MA)
+Cloud Print Supply,CA,LLC-Single,Credit Card,Printing,3100.00,Cleared (1099-K Card Excluded)
+QuickShip Logistics,NY,Sole Prop,PayPal Goods & Services,Freight,2400.00,Cleared (1099-K PSE Excluded)
+Harbor Law Group PC,FL,Corporation,Check,Legal Services,1500.00,Attorney Exception Review
+Acme Design LLC,OH,LLC-Single,ACH,Web Dev,1200.00,Duplicate Name Check (Combine with ACME DESIGN)
+ACME DESIGN,OH,LLC-Single,ACH,Web Dev,950.00,Duplicate Name Check (Combined $2150 -> Federal Required)

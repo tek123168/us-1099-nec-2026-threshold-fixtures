@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "service": "Threshold1099",
+  "canonical_url": "https://threshold1099.com/",
+  "github_fixtures_url": "https://github.com/tek123168/us-1099-nec-2026-threshold-fixtures",
+  "execution_model": "100% browser-local client-side JavaScript; 0 KB uploaded; zero TINs or vendor CSVs leave browser RAM",
+  "tax_year": 2026,
+  "filing_deadline": "2027-02-01",
+  "federal_1099_nec_threshold_usd": 2000,
+  "highlighted_600_state_exceptions": [
+    { "state": "WI", "name": "Wisconsin", "state_threshold_usd": 600, "cfsf_gap_note": "No federal 1099-NEC is filed below $2,000, so CF/SF will not forward state-only records." },
+    { "state": "MS", "name": "Mississippi", "state_threshold_usd": 600, "cfsf_gap_note": "No federal 1099-NEC is filed below $2,000, so CF/SF will not forward state-only records." },
+    { "state": "VT", "name": "Vermont", "state_threshold_usd": 600, "cfsf_gap_note": "No federal 1099-NEC is filed below $2,000, so CF/SF will not forward state-only records." },
+    { "state": "MA", "name": "Massachusetts", "state_threshold_usd": 600, "cfsf_gap_note": "No federal 1099-NEC is filed below $2,000, so CF/SF will not forward state-only records." }
+  ],
+  "exclusions_and_edge_cases": [
+    { "rule": "1099k_payment_exclusion", "detail": "Exclude credit card, debit card, and third-party payment network (PayPal/Stripe) settlements from 1099-NEC totals to avoid double reporting." },
+    { "rule": "duplicate_vendor_normalization", "detail": "Normalize vendor name variants (e.g., Acme Design LLC vs ACME DESIGN) before applying threshold sums." },
+    { "rule": "entity_and_attorney_review", "detail": "Flag S-Corp/C-Corp exemptions while preserving mandatory attorney fee review." }
+  ]
+}
